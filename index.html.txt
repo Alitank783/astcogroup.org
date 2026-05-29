@@ -247,7 +247,7 @@
                 <h3>Exclusive Home</h3>
                 <p>Curating luxury spaces with elite interior products, furniture, and modern home styling solutions.</p>
             </div>
-            <div class="card" id="alkheel-hyper">
+            <div class="card" id="alnkheel-hyper">
                 <div class="card-icon"><i data-lucide="shopping-basket" size="32" style="color: #16a34a;"></i></div>
                 <h3>ALnkheel Hyper Market</h3>
                 <p>Providing top-quality consumer goods, fresh foods, and household essentials under one roof.</p>
