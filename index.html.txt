@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTCO Enterprises Group</title>
+    <!-- Lucide Icons Script -->
+    <script src="https://jsdelivr.net"></script>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --text: #334155;
+            --bg: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            padding-top: 80px;
+        }
+
+        header {
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: var(--primary);
+            letter-spacing: -0.05em;
+        }
+
+        /* Right Dropdown Menu Styles */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.2rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .dropdown-btn:hover {
+            background: #1e293b;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: white;
+            min-width: 300px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            margin-top: 0.5rem;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown-item {
+            color: var(--text);
+            padding: 1rem;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: background 0.2s;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .dropdown-item:last-child {
+            border-bottom: none;
+        }
+
+        .dropdown-item:hover {
+            background-color: #f1f5f9;
+        }
+
+        .item-info h4 {
+            color: var(--primary);
+            font-size: 0.95rem;
+            margin-bottom: 0.1rem;
+        }
+
+        .item-info p {
+            font-size: 0.75rem;
+            color: #64748b;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 2rem 3rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #475569;
+            margin-bottom: 2rem;
+        }
+
+        /* Content Grid */
+        .grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 6rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            scroll-margin-top: 100px; /* Prevents header overlap when jumping to anchor */
+        }
+
+        .card-icon {
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <div class="logo">ASTCO ENTERPRISES</div>
+            
+            <!-- Right-side Icon Dropdown Menu -->
+            <div class="dropdown">
+                <button class="dropdown-btn">
+                    <span>Our Brands</span>
+                    <i data-lucide="layout-grid"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="#exclusive-home" class="dropdown-item">
+                        <i data-lucide="home" style="color: #e11d48;"></i>
+                        <div class="item-info">
+                            <h4>Exclusive Home</h4>
+                            <p>Premium Living & Decor</p>
+                        </div>
+                    </a>
+                    <a href="#alkheel-hyper" class="dropdown-item">
+                        <i data-lucide="shopping-basket" style="color: #16a34a;"></i>
+                        <div class="item-info">
+                            <h4>ALnkheel Hyper Market</h4>
+                            <p>Daily Retail & Groceries</p>
+                        </div>
+                    </a>
+                    <a href="#alnkheel-mall" class="dropdown-item">
+                        <i data-lucide="shopping-bag" style="color: #2563eb;"></i>
+                        <div class="item-info">
+                            <h4>ALnkheel Mall</h4>
+                            <p>Shopping & Lifestyle Destination</p>
+                        </div>
+                    </a>
+                    <a href="#fun-zone" class="dropdown-item">
+                        <i data-lucide="party-popper" style="color: #ea580c;"></i>
+                        <div class="item-info">
+                            <h4>Fun Zone</h4>
+                            <p>Family Entertainment Center</p>
+                        </div>
+                    </a>
+                    <a href="#wave-energy" class="dropdown-item">
+                        <i data-lucide="zap" style="color: #ca8a04;"></i>
+                        <div class="item-info">
+                            <h4>WAVE</h4>
+                            <p>Energy Solutions & Innovation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Diversified Excellence, Shaping Tomorrow.</h1>
+            <p>ASTCO Enterprises Group drives innovation and quality across retail, lifestyle, entertainment, and sustainable energy sectors.</p>
+        </section>
+
+        <section class="grid">
+            <div class="card" id="exclusive-home">
+                <div class="card-icon"><i data-lucide="home" size="32" style="color: #e11d48;"></i></div>
+                <h3>Exclusive Home</h3>
+                <p>Curating luxury spaces with elite interior products, furniture, and modern home styling solutions.</p>
+            </div>
+            <div class="card" id="alkheel-hyper">
+                <div class="card-icon"><i data-lucide="shopping-basket" size="32" style="color: #16a34a;"></i></div>
+                <h3>ALnkheel Hyper Market</h3>
+                <p>Providing top-quality consumer goods, fresh foods, and household essentials under one roof.</p>
+            </div>
+            <div class="card" id="alnkheel-mall">
+                <div class="card-icon"><i data-lucide="shopping-bag" size="32" style="color: #2563eb;"></i></div>
+                <h3>ALnkheel Mall</h3>
+                <p>A premier lifestyle hub housing international retail brands, premium dining, and experiences.</p>
+            </div>
+            <div class="card" id="fun-zone">
+                <div class="card-icon"><i data-lucide="party-popper" size="32" style="color: #ea580c;"></i></div>
+                <h3>Fun Zone</h3>
+                <p>Next-generation entertainment fields featuring safe, interactive games and activities for the entire family.</p>
+            </div>
+            <div class="card" id="wave-energy">
+                <div class="card-icon"><i data-lucide="zap" size="32" style="color: #ca8a04;"></i></div>
+                <h3>WAVE Energy Solutions</h3>
+                <p>Leading sustainable transformation with forward-thinking renewable energy infrastructure and utilities.</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Initialize the icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
